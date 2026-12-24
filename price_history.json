@@ -1068,5 +1068,15 @@
     "package_price": 85.35,
     "price_per_bag": 28.45,
     "available": false
+  },
+  {
+    "timestamp": "2026-12-24T18:15:24.417195+00:00",
+    "date": "2026-12-24",
+    "source": "https://www.naturesblendbydrmarty.com/",
+    "offer_type": "one-time",
+    "bags": 3,
+    "package_price": 85.35,
+    "price_per_bag": 28.45,
+    "available": false
   }
 ]
